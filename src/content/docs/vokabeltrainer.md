@@ -1,6 +1,7 @@
 ---
 title: Vokabeltrainer
 description: Ein Vokabeltrainer für Fremdsprachen auf dem Handy oder Tablet der Kinder — schriftlich und mündlich, mit Lernplan bis zum nächsten Vokabeltest
+image: ../../../public/bilder/vokabeltrainer/vorschau.png
 sidebar:
   position: 9
 ---
