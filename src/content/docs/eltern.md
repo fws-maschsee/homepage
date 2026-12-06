@@ -36,6 +36,11 @@ irgendwann nicht mehr stimmt.
 
 Nichts davon ist neu erfunden. Es ist nur an einem Ort statt an zwölf.
 
+Für die Kinder gibt es außerdem einen
+[Vokabeltrainer](/docs/vokabeltrainer) fürs Handy oder Tablet: ein paar
+Minuten am Tag, schriftlich oder mündlich, mit einem Lernplan bis zum
+nächsten Vokabeltest.
+
 ## Warum es ein Kontaktbuch gibt
 
 Neben den Klassenseiten gibt es eine weitere Seite: das Kontaktbuch der

@@ -18,6 +18,7 @@ Die Startseite gibt den Überblick. Hier steht das Ausführliche.
 | für die Schule Verantwortung tragen | [Für Schulleitung, Vorstand und Geschäftsführung](/docs/schule) |
 | wissen wollen, was technisch läuft | [Technik](/docs/technik) |
 | das an Ihrer Schule nachbauen wollen | [Zum Nachbauen](/docs/nachbauen) |
+| Ihr Kind beim Vokabellernen begleiten wollen | [Vokabeltrainer](/docs/vokabeltrainer) |
 
 :::note[Kein Angebot der Schule]
 
