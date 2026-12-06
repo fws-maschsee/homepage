@@ -113,8 +113,13 @@ an und weise sie Mia zu“ — den Rest erledigt der Assistent. Auf demselben
 Weg werden Vokabeltests mit Datum und Wortauswahl eingetragen.
 
 Listen werden innerhalb der Klasse geteilt: Eine Familie tippt die Wörter
-ab, alle Kinder der Klasse können sie lernen. Familien kommen über einen
-Einladungslink in die Klasse.
+ab, alle Kinder der Klasse können sie lernen. Die Klasse ergibt sich aus dem
+Schulkonto: Wer dort einer Klasse angehört, ist im Vokabeltrainer
+automatisch in derselben Klasse, ohne Einladung. Die Klassenlisten sehen
+alle Familien der Klasse.
+
+Ein zweites Elternteil kommt über eine Einladung in die eigene Familie und
+sieht dann dieselben Kinder und Listen.
 
 Im Elternbereich sehen Sie für jedes Kind, wie viel es geübt hat, welche
 Wörter sitzen und welche noch schwerfallen.
